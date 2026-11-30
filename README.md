@@ -20,7 +20,7 @@
 <br><br>
 <!-- Added id="color-palette" so your update script catches it flawlessly -->
 <p align="center" id="color-palette">
-  <img alt="#311614" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/311614.png" width="25" height="20" /><img alt="#a75632" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/a75632.png" width="25" height="20" /><img alt="#532a21" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/532a21.png" width="25" height="20" /><img alt="#150808" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/150808.png" width="25" height="20" /><img alt="#7f462e" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/7f462e.png" width="25" height="20" />
+  <img alt="#5f5f63" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/5f5f63.png" width="25" height="20" /><img alt="#201d22" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/201d22.png" width="25" height="20" /><img alt="#b8b7b8" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/b8b7b8.png" width="25" height="20" /><img alt="#444145" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/444145.png" width="25" height="20" /><img alt="#888383" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/888383.png" width="25" height="20" />
 </p>
 </td>
 <td width="65%" valign="middle">
