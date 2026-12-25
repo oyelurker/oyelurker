@@ -20,7 +20,7 @@
 <br><br>
 <!-- Added id="color-palette" so your update script catches it flawlessly -->
 <p align="center" id="color-palette">
-  <img alt="#72675b" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/72675b.png" width="25" height="20" /><img alt="#e6d249" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/e6d249.png" width="25" height="20" /><img alt="#94aeaf" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/94aeaf.png" width="25" height="20" /><img alt="#0e0e0e" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/0e0e0e.png" width="25" height="20" /><img alt="#dcdfd4" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/dcdfd4.png" width="25" height="20" />
+  <img alt="#113152" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/113152.png" width="25" height="20" /><img alt="#737d9c" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/737d9c.png" width="25" height="20" /><img alt="#0a101f" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/0a101f.png" width="25" height="20" /><img alt="#335482" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/335482.png" width="25" height="20" /><img alt="#780c43" src="https://raw.githubusercontent.com/oyelurker/oyelurker/main/img/780c43.png" width="25" height="20" />
 </p>
 </td>
 <td width="65%" valign="middle">
@@ -38,7 +38,7 @@ oyelurker@github
 👀 Mostly lurking, occasionally shipping
 
  
-💻 Total commits: 907
+💻 Total commits: 924
 ⭐ Total stars gained: 14
 ────                                                                            ────
 ```
